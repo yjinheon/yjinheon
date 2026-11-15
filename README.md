@@ -141,10 +141,10 @@ I'm interested in..
 - [뉴스 요약문 생성 모델 개발](https://github.com/seawavve/NLG_summarization)
 
 ## Recent Writings 
- - [[Iceberg]동시쓰기와 커밋 충돌](https://yjinheon.netlify.app/posts/02de/00-storage/otf-02-concurrent-commit/) (2026-08-09)
- - [[Iceberg]Open Table format 개요](https://yjinheon.netlify.app/posts/02de/00-storage/otf-01/) (2026-08-02)
- - [[DE Design Pattern]09-01 Audit-Write-Audit-Publish](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-01-audit-write-audit-publish/) (2026-04-03)
- - [[DE Design Pattern]09-02 Constraint Enforcer](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-02_constraint_enforcer/) (2026-04-03)
- - [[DE Design Pattern]09-03 Schema Coompatibility Enforcer](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-03-schema-compatibiliy/) (2026-04-03)
+ - [[Iceberg]04. 회고: dbt delete+insert 재실행이 파일 직접 읽기를 막은 이유와 optimize](https://yjinheon.netlify.app/posts/02de/00-storage/iceberg-04-delete-insert-position-delete/) (2026-11-10)
+ - [[Kafka] 발행 기록 테이블은 Outbox가 아니다 — 트랜잭션 없는 DB에서 Outbox 만들기](https://yjinheon.netlify.app/posts/02de/04-kafka/kafka-batch-outbox/) (2026-11-10)
+ - [[Spark] Spark on K8s의 로컬 디렉토리와 Pod 수명주기](https://yjinheon.netlify.app/posts/02de/03-spark/spark-k8s-local-dir-lifecycle/) (2026-11-09)
+ - [[ClickHouse] 경로가 병목일 때: Iceberg Parquet 직접 읽기로 발행 84분 → 3분](https://yjinheon.netlify.app/posts/02de/00-storage/clickhouse-s3-direct-publish/) (2026-11-06)
+ - [[Trino]동적 필터와 파일 프루닝](https://yjinheon.netlify.app/posts/02de/03-spark/trino-dynamic-filter-pruning/) (2026-11-06)
 
- Last Updated: 2026-11-08 20:12:36
+ Last Updated: 2026-11-15 20:52:36
