@@ -141,10 +141,10 @@ I'm interested in..
 - [뉴스 요약문 생성 모델 개발](https://github.com/seawavve/NLG_summarization)
 
 ## Recent Writings 
- - [[Spark] YARN에서 Spark on K8s로 — 이관 절차와 검토사항](https://yjinheon.netlify.app/posts/02de/03-spark/spark-yarn-to-k8s-migration/) (2026-11-12)
- - [[Iceberg]04. 회고: dbt delete+insert 재실행이 파일 직접 읽기를 막은 이유와 optimize](https://yjinheon.netlify.app/posts/02de/00-storage/iceberg-04-delete-insert-position-delete/) (2026-11-10)
- - [[Kafka] 발행 기록 테이블은 Outbox가 아니다 — 트랜잭션 없는 DB에서 Outbox 만들기](https://yjinheon.netlify.app/posts/02de/04-kafka/kafka-batch-outbox/) (2026-11-10)
  - [[Spark] Spark on K8s의 로컬 디렉토리와 Pod 수명주기](https://yjinheon.netlify.app/posts/02de/03-spark/spark-k8s-local-dir-lifecycle/) (2026-11-09)
  - [[ClickHouse] 경로가 병목일 때: Iceberg Parquet 직접 읽기로 발행 84분 → 3분](https://yjinheon.netlify.app/posts/02de/00-storage/clickhouse-s3-direct-publish/) (2026-11-06)
+ - [[Iceberg]03. 테이블 유지보수: Expire, Compaction, Optimize, Orphan](https://yjinheon.netlify.app/posts/02de/00-storage/iceberg-03-maintenance/) (2026-10-24)
+ - [[SQL]분산 조인: Broadcast vs Shuffle](https://yjinheon.netlify.app/posts/02de/06-sql/de-sql-distributed-join/) (2026-10-24)
+ - [[SQL]Join 알고리즘: Nested Loop vs Hash vs Sort Merge](https://yjinheon.netlify.app/posts/02de/06-sql/de-sql-join-algorithms/) (2026-10-24)
 
- Last Updated: 2026-11-22 21:27:05
+ Last Updated: 2026-11-29 09:45:42
