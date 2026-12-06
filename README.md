@@ -147,4 +147,4 @@ I'm interested in..
  - [[SQL]분산 조인: Broadcast vs Shuffle](https://yjinheon.netlify.app/posts/02de/06-sql/de-sql-distributed-join/) (2026-10-24)
  - [[SQL]Join 알고리즘: Nested Loop vs Hash vs Sort Merge](https://yjinheon.netlify.app/posts/02de/06-sql/de-sql-join-algorithms/) (2026-10-24)
 
- Last Updated: 2026-11-29 22:11:09
+ Last Updated: 2026-12-06 22:12:38
