@@ -141,10 +141,10 @@ I'm interested in..
 - [뉴스 요약문 생성 모델 개발](https://github.com/seawavve/NLG_summarization)
 
 ## Recent Writings 
- - [[Spark] Spark on K8s의 로컬 디렉토리와 Pod 수명주기](https://yjinheon.netlify.app/posts/02de/03-spark/spark-k8s-local-dir-lifecycle/) (2026-11-09)
- - [[ClickHouse] 경로가 병목일 때: Iceberg Parquet 직접 읽기로 발행 84분 → 3분](https://yjinheon.netlify.app/posts/02de/00-storage/clickhouse-s3-direct-publish/) (2026-11-06)
- - [[Iceberg]03. 테이블 유지보수: Expire, Compaction, Optimize, Orphan](https://yjinheon.netlify.app/posts/02de/00-storage/iceberg-03-maintenance/) (2026-10-24)
- - [[SQL]분산 조인: Broadcast vs Shuffle](https://yjinheon.netlify.app/posts/02de/06-sql/de-sql-distributed-join/) (2026-10-24)
- - [[SQL]Join 알고리즘: Nested Loop vs Hash vs Sort Merge](https://yjinheon.netlify.app/posts/02de/06-sql/de-sql-join-algorithms/) (2026-10-24)
+ - [[Iceberg]Open Table format 개요](https://yjinheon.netlify.app/posts/02de/00-storage/otf-01/) (2026-08-02)
+ - [[DE Design Pattern]09-01 Audit-Write-Audit-Publish](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-01-audit-write-audit-publish/) (2026-04-03)
+ - [[DE Design Pattern]09-02 Constraint Enforcer](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-02_constraint_enforcer/) (2026-04-03)
+ - [[DE Design Pattern]09-03 Schema Coompatibility Enforcer](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-03-schema-compatibiliy/) (2026-04-03)
+ - [[DE Design Pattern]08-03. Bucket](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/08_data_storage/08-03-bucket/) (2026-03-27)
 
- Last Updated: 2026-12-20 19:00:23
+ Last Updated: 2026-12-27 17:31:08
