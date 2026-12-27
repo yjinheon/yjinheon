@@ -147,4 +147,4 @@ I'm interested in..
  - [[DE Design Pattern]09-03 Schema Coompatibility Enforcer](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/09_data_quality/09-03-schema-compatibiliy/) (2026-04-03)
  - [[DE Design Pattern]08-03. Bucket](https://yjinheon.netlify.app/posts/02de/07-de-design-pattern/08_data_storage/08-03-bucket/) (2026-03-27)
 
- Last Updated: 2026-12-27 17:31:08
+ Last Updated: 2026-12-27 20:02:51
